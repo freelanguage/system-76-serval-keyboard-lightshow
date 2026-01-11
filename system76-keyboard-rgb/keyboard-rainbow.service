@@ -1,0 +1,12 @@
+[Unit]
+Description=System76 Keyboard Rainbow Effect
+After=multi-user.target
+
+[Service]
+Type=simple
+ExecStart=/usr/bin/python3 /usr/local/bin/keyboard_dance.py rainbow
+Restart=on-failure
+RestartSec=5
+
+[Install]
+WantedBy=multi-user.target
